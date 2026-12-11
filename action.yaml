@@ -1,4 +1,3 @@
-
 name: Git strict-verify-commit
 description: Verify Git commit SSH signature strictly
 
